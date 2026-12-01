@@ -15,7 +15,7 @@ Portfolio: **[abdoul-nasser.me](https://abdoul-nasser.me)** · [LinkedIn](https:
 | [**Mini-Heroku**](https://github.com/Abdoulnasse-8/mini-heroku) | Self-hosted PaaS: `git push` → Docker build → container behind Caddy with automatic HTTPS. Logs (SSE), CPU/RAM metrics, scaling, rollback, Fernet-encrypted env vars, hashed API tokens. Python · FastAPI · Docker · Azure |
 | [**Microservices on ECS Fargate**](https://github.com/Abdoulnasse-8/Containerized-Microservices-with-ECS-Fargate-and-Service-Discovery) | 3 services in private subnets across 2 AZs, ALB path routing, Cloud Map, Secrets Manager, Redis, X-Ray. 68 resources in Terraform. The ECR scan found a critical CVE in the base image. |
 | [**CabinetMedical**](https://github.com/Abdoulnasse-8/CabinetMedical) | Containerized Spring Boot REST API with JWT, BCrypt and 3 roles (team project) |
-| [**born2beroot**](https://github.com/Abdoulnasse-8/born2beroot) | Debian server hardening at 1337: SSH, UFW, sudo, password policy |
+| [**push_swap**](https://github.com/Abdoulnasse-8/push_swap-42) · [**A-Maze-Ing**](https://github.com/Abdoulnasse-8/A-Maze-Ing_42) | 1337 projects: sorting a stack with as few operations as possible (radix sort, in C) · maze generator and solver in Python (team of 2; my part: config parsing, visualization, error handling) |
 
 #### Tools I use
 
